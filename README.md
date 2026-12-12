@@ -20,7 +20,8 @@
 <!-- SOCIALS — LinkedIn stays brand blue (glyph vanishes on custom fills). Others themed. -->
 <a href="https://www.linkedin.com/in/safak-senal-61/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://github.com/safak-senal-61"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=aa9bef" alt="GitHub"></a>&nbsp;&nbsp;
-<a href="https://x.com/safak_senal_61"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=aa9bef" alt="X"></a>
+<a href="https://x.com/safak_senal_61"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=aa9bef" alt="X"></a>&nbsp;&nbsp;
+<a href="https://senalyth.com"><img src="https://img.shields.io/badge/senalyth.com-0d1117?style=for-the-badge&logo=cloudflare&logoColor=aa9bef" alt="senalyth.com"></a>
 
 <br>
 
@@ -50,6 +51,25 @@ Hem web hem mobil istemciler için uçtan uca ürünler geliştiriyorum, ve tek 
 ## my perfect stack`
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,graphql,prisma,postgres,mongodb,redis,py,fastapi,flutter,dart,docker,linux,aws,git,vscode,tailwind&perline=7" alt="tech stack">
+
+</div>
+
+---
+
+<div align="center">
+
+## live portfolio
+
+<!-- Canlı kişisel site: Cloudflare Workers + Neon Postgres. Projeler ve GitHub istatistikleri her gün otomatik senkronlanır. -->
+<a href="https://senalyth.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"  srcset="assets/portfolio-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.png">
+    <img src="assets/portfolio-dark.png" width="100%" alt="senalyth.com canlı portfolyo ekran görüntüsü">
+  </picture>
+</a>
+
+<sub><a href="https://senalyth.com"><code>senalyth.com</code></a> · projeler · arşiv · iletişim</sub>
 
 </div>
 
