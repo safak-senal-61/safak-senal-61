@@ -60,16 +60,22 @@ Hem web hem mobil istemciler için uçtan uca ürünler geliştiriyorum, ve tek 
 
 ## live portfolio
 
-<!-- Canlı kişisel site: Cloudflare Workers + Neon Postgres. Projeler ve GitHub istatistikleri her gün otomatik senkronlanır. -->
+<!-- Canlı kişisel site: Cloudflare Workers + Neon Postgres + Three.js/GSAP.
+     Önizleme, .github/workflows/portfolio.yml ile her hafta siteden yeniden kaydedilir. -->
 <a href="https://senalyth.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="assets/portfolio-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.png">
-    <img src="assets/portfolio-dark.png" width="100%" alt="senalyth.com canlı portfolyo ekran görüntüsü">
+    <source media="(prefers-color-scheme: dark)"  srcset="assets/portfolio-dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.gif">
+    <img src="assets/portfolio-dark.gif" width="100%" alt="senalyth.com canlı önizleme: tek backend, üç istemci 3B kaydırma sahnesi">
   </picture>
 </a>
 
-<sub><a href="https://senalyth.com"><code>senalyth.com</code></a> · projeler · arşiv · iletişim</sub>
+<a href="https://senalyth.com"><img src="https://img.shields.io/website?url=https%3A%2F%2Fsenalyth.com&up_message=canl%C4%B1&down_message=kapal%C4%B1&style=flat&labelColor=0d1117&color=eaa25c&label=senalyth.com" alt="senalyth.com durumu"></a>
+<a href="https://senalyth.com/#projeler"><img src="https://img.shields.io/badge/projeler-0d1117?style=flat&logo=github&logoColor=eaa25c" alt="projeler"></a>
+<a href="https://senalyth.com/#arsiv"><img src="https://img.shields.io/badge/ar%C5%9Fiv-0d1117?style=flat&logo=git&logoColor=eaa25c" alt="arşiv"></a>
+<a href="https://senalyth.com/#iletisim"><img src="https://img.shields.io/badge/ileti%C5%9Fim-0d1117?style=flat&logo=gmail&logoColor=eaa25c" alt="iletişim"></a>
+
+<sub>Önizlemeye tıkla, site canlı açılır · Three.js · GSAP · Lenis · Lottie · Cloudflare Workers · Neon</sub>
 
 </div>
 
